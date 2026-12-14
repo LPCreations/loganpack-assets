@@ -1,0 +1,119 @@
+/* Leadership and the engine are paired at the same reading level. */
+.hero .role{font-size:clamp(23px,2.26vw,43px);line-height:1.1;letter-spacing:-.05em}
+.hero .remit{max-width:24em;text-wrap:pretty}
+.remit a{color:var(--blue);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+.remit a:hover{color:var(--ink)}
+.leadership{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding-block:clamp(52px,5vw,92px);border-bottom:1px solid var(--rule)}
+.leadership h2{font-size:clamp(54px,5.5vw,105px)}
+.leadership>div{display:grid;grid-template-rows:auto 1fr auto 44px;justify-items:start;gap:1em}
+.leadership>div+div{border-left:1px solid var(--rule);padding-left:10%}
+.leadership p{max-width:44ch;font-size:clamp(16px,1.36vw,25px);color:var(--grey);text-wrap:pretty}
+.leadership strong{font-weight:525;letter-spacing:-.035em;font-size:clamp(18px,1.6vw,30px);max-width:35ch;text-wrap:pretty}
+.leadership a{align-self:end;padding-right:.55em}
+.leadership>div:first-child a svg{rotate:135deg}
+@supports(grid-template-rows:subgrid){
+ @media(min-width:741px){
+  .leadership{grid-template-rows:repeat(4,auto);row-gap:1em}
+  .leadership>div{grid-row:span 4;grid-template-rows:subgrid}
+ }
+}
+[data-scene=gtm-engine]{background:#081333}
+[data-scene=attribution]{background:#042832}
+.signal{position:absolute;width:47%;left:4%;top:5%;font-size:clamp(11px,3.1cqw,25px);font-weight:475;letter-spacing:-.028em;line-height:1.13;text-wrap:balance}
+.signal:nth-child(even){text-align:right;left:auto;right:4%;width:42%}
+.signal:nth-child(n+3){top:auto;bottom:5%}
+.marks .signal b{display:block;font-size:8.45cqw;line-height:1.04;letter-spacing:-.036em;color:#bdf8ff;margin-bottom:.035em;white-space:nowrap}
+.signal:nth-child(2) b{color:#ffd1a8}
+.signal:nth-child(3) b{color:#c9c6ff}
+.signal:nth-child(4) b{color:#9dffe2}
+.signal small{display:block;font-size:max(10px,2.55cqw);margin-top:.15em;color:#c2d1fb}
+.source-title,.known{position:absolute;text-align:center;font-weight:480;letter-spacing:-.024em}
+.source-title{top:5.5%;width:100%;font-size:4.1cqw}
+.known{bottom:4%;width:48%;left:2%;font-size:3.7cqw}
+.known:last-child{left:auto;right:2%}
+.marks .known b{display:inline-block;vertical-align:baseline;font-size:7.2cqw;color:#aaffeb;margin-right:.07em}
+.mailings{margin-top:1.4em;color:var(--grey);text-wrap:pretty;max-width:68ch}
+.mailings strong{color:var(--ink);font-weight:525}
+#gtm-engine .scale dl{row-gap:2em}
+.engine-link{border-bottom:1px solid var(--rule)}
+.engine-link a,.engine-link small{display:flex;align-items:center;justify-content:space-between}
+.engine-link a{color:var(--blue);padding-block:1.4em}
+.engine-link a:hover{color:var(--ink)}
+.engine-link a span{font:400 clamp(30px,3vw,61px)/1.1 var(--serif);letter-spacing:-.032em}
+.engine-link small{gap:1.35em;font-weight:550}
+.engine-link a:hover svg{transform:translate(2px,-2px)}
+@media(min-width:741px){
+ .entry:has(#project-gtm-engine){grid-column:1/-1}
+ .portfolio #project-gtm-engine{display:grid;grid-template-columns:55% 1fr;gap:min(4vw,76px);align-items:center}
+ .portfolio #project-gtm-engine .card-text{padding:0;margin:0}
+ .portfolio #project-gtm-engine .kicker{max-width:calc(100% - 36px);flex-wrap:wrap}
+ .portfolio #project-gtm-engine h3{font-size:min(4.07vw,79px);margin-top:.52em}
+ #project-gtm-engine .go{top:-.68em;width:2.15em}
+ .portfolio #project-gtm-engine .record{margin:1em 0 0}
+ #gtm-engine .scale dl{grid-template-columns:repeat(4,1fr)}
+ #gtm-engine .scale dl>div:nth-child(5){border:0;padding-left:0}
+}
+@media(min-width:1051px){
+ .shelf #project-attribution{grid-column:1/-1;display:grid;grid-template-columns:46% 1fr;gap:min(4vw,76px);align-items:center}
+ .shelf #project-attribution h3{font-size:min(3.8vw,73px)}
+ .shelf #project-attribution .mini-text{margin:0}
+ .shelf #project-attribution>svg{bottom:auto;top:0}
+}
+@media(max-width:740px){
+ .hero .role{font-size:clamp(22px,6.6vw,31px)}
+ .hero .remit{max-width:32em}
+ .leadership{display:block;padding:38px 0}
+ .leadership>div{display:block}
+ .leadership p{margin:14px 0}
+ .leadership strong{display:block}
+ .leadership>div+div{margin-top:32px;padding:30px 0 0;border-top:1px solid var(--rule);border-left:0}
+ .engine-link small{font-size:0}
+ .engine-link small svg{width:19px;height:19px}
+ #gtm-engine .scale dl{row-gap:1.43em}
+ .leadership a{margin-top:.6em}
+ #attribution .lead .period span{display:block;font-size:0;margin-top:3px}
+}
+@media(max-width:359px){
+ .hero .pin{font-size:9px;letter-spacing:.055em}
+ .signal{font-size:10px}
+}
+#attribution .lead .kicker,.shelf #project-attribution .kicker{display:block;text-wrap:balance}
+#attribution .lead h1,.shelf #project-attribution h3{ text-wrap:balance }
+#attribution .lead .period{max-width:38em;text-wrap:pretty}
+@media(min-width:741px) and (max-width:1023px){
+ #attribution .lead .period span{display:block;font-size:0;margin-top:3px}
+ .roster :is(#project-routing,#project-attribution) .wide{display:none}
+ .roster :is(#project-routing,#project-attribution) .phone{display:inline}
+}
+#gtm-engine .filmline{align-items:center;justify-content:space-between;gap:.68em;padding:.73em 4%}
+#gtm-engine .metric{font-size:max(12px,.84em);color:#ecf4ff;line-height:1.36;text-wrap:balance}
+#gtm-engine .metric::first-line{font-weight:530}
+@media(max-width:1330px){
+ #gtm-engine .metric span{display:block;font-size:0}
+}
+#gtm-engine .metric span{color:inherit}
+@media(min-width:741px){
+ #gtm-engine .take .meaning{margin-top:0}
+}
+@media(max-width:480px){
+ #gtm-engine .filmline{padding:.5em .64em}
+ #gtm-engine .metric{font-size:clamp(11px,3vw,13px);line-height:1.27;text-wrap:pretty}
+}
+#gtm-engine .mine{font-weight:525;color:var(--ink)}
+#gtm-engine .lead h1{text-wrap:balance}
+#gtm-engine .scale h2{color:var(--accent)}
+#gtm-engine .scale dl>div{padding-right:1em}
+.engine-link:has(.mailings){padding-top:1.3em;border-top:1px solid var(--rule);border-bottom:0}
+.engine-link .mailings{margin:0}
+@media(min-width:1051px){
+ .engine-link:has(.mailings){display:flex;align-items:center;gap:5vw;justify-content:space-between;padding-block:2em}
+ .engine-link:has(.mailings) a{padding:.5em 0;white-space:nowrap;flex-direction:column;align-items:start;gap:.65em}
+ .engine-link .mailings{max-width:48ch;font-size:1.24em}
+}
+
+/* The fourth flagship still fits a 1440 × 900 Work view. */
+@media(min-width:1100px){
+ .catalog .index-head{padding-block:clamp(12px,1.06vw,24px)}
+ .roster .mini{padding-block:clamp(14px,1.04vw,24px);grid-template-columns:16.4% 1fr auto}
+ .roster .mini h2{font-size:clamp(29px,2.72vw,53px);max-width:41ch}
+}
